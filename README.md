@@ -36,7 +36,7 @@
 <!-- 2. ИЛЛЮСТРАЦИЯ СПРАВА: загрузи файл в ./assets/side-art.png -->
 <!-- Рекомендуемое разрешение: 500x500 px (PNG без фона)       -->
 <!-- ========================================================= -->
-<img align="right" width="210" src="./assets/side-art.png" alt="Side Artwork" />
+<img align="right" width="210" src="side_bar.jpg" alt="Side Artwork" />
 
 Software and systems engineer based in **Uzbekistan** focused on low-level programming, custom embedded hardware, and full-stack web applications. Driven by clean architecture, deterministic performance, and minimalist developer tooling.
 
