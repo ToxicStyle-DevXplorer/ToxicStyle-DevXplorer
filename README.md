@@ -1,28 +1,50 @@
+<!-- ========================================================= -->
+<!-- 1. ВЕРХНИЙ БАННЕР: загрузи файл в ./assets/banner.png    -->
+<!-- Рекомендуемое разрешение: 1280x320 px (или 1600x400 px)   -->
+<!-- ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:112A32,100:0D1117&height=120&text=ToxicStyle-DevXplorer&fontSize=32&fontColor=E6EDF3&desc=Systems%2C%20Embedded%20%26%20Software%20Engineering&descSize=15&descColor=2DD4BF&fontAlignY=42&descAlignY=68" width="100%" alt="Header" />
+  <img src="./assets/banner.png" width="100%" alt="ToxicStyle-DevXplorer Banner" />
+</div>
+
+<div align="center">
+  <h1>ToxicStyle-DevXplorer</h1>
+  <p><strong>Systems, Embedded & Software Engineering</strong></p>
+
+  <!-- Анимированный подзаголовок в стиле фото 1 -->
+  <a href="https://github.com/ToxicStyle-DevXplorer">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=2DD4BF&center=true&vCenter=true&width=520&lines=Low-Level+Systems+%26+Deterministic+Performance;Custom+Embedded+Hardware+%28ESP32-S3+%2F+nRF52840%29;Full-Stack+Web+%26+Autonomous+RL+in+Godot+4" alt="Typing SVG" />
+  </a>
 </div>
 
 <p align="center">
   <a href="https://github.com/ToxicStyle-DevXplorer?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Systems_%26_Embedded-161B22?style=flat-square&logo=gnubash&logoColor=2DD4BF" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-Systems_%26_Embedded-161B22?style=for-the-badge&logo=gnubash&logoColor=2DD4BF" alt="Focus" />
   </a>
   <a href="https://github.com/ToxicStyle-DevXplorer?tab=followers">
-    <img src="https://img.shields.io/github/followers/ToxicStyle-DevXplorer?label=Followers&style=flat-square&color=161B22&labelColor=161B22&logo=github&logoColor=818CF8" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/ToxicStyle-DevXplorer?label=Followers&style=for-the-badge&color=161B22&labelColor=161B22&logo=github&logoColor=818CF8" alt="Followers" />
   </a>
   <a href="https://komarev.com/ghpvc/?username=ToxicStyle-DevXplorer">
-    <img src="https://komarev.com/ghpvc/?username=ToxicStyle-DevXplorer&label=Views&color=161B22&style=flat-square" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=ToxicStyle-DevXplorer&label=Views&color=161B22&style=for-the-badge" alt="Profile Views" />
   </a>
 </p>
 
 ---
 
-### About
+### About Me
 
-Software and systems engineer focused on low-level programming, custom embedded hardware, and full-stack web applications. Interested in clean architecture, deterministic performance, and minimalist developer tooling.
+<!-- ========================================================= -->
+<!-- 2. ИЛЛЮСТРАЦИЯ СПРАВА: загрузи файл в ./assets/side-art.png -->
+<!-- Рекомендуемое разрешение: 500x500 px (PNG без фона)       -->
+<!-- ========================================================= -->
+<img align="right" width="210" src="./assets/side-art.png" alt="Side Artwork" />
 
-- **Systems & Application Development:** Writing efficient native code in `C++`, automation and machine learning pipelines in `Python`, and responsive web interfaces with `JavaScript` and `Tailwind CSS`.
+Software and systems engineer based in **Uzbekistan** focused on low-level programming, custom embedded hardware, and full-stack web applications. Driven by clean architecture, deterministic performance, and minimalist developer tooling.
+
+- **Systems & Software:** Writing efficient native code in `C++`, automation and machine learning pipelines in `Python`, and responsive interfaces with `JavaScript` and `Tailwind CSS`.
 - **Hardware & Firmware:** Designing and building wireless ergonomic split keyboards (`Corne` / `nRF52840` / `ZMK`) and interactive microcontroller prototypes on `ESP32-S3`.
-- **Current Focus:** Developing **SkillOrbit** (a peer-to-peer skill-sharing platform) and training autonomous reinforcement learning agents in **Godot Engine 4**.
+- **Current Focus:** Building **SkillOrbit** (peer-to-peer skill-sharing platform) and training autonomous reinforcement learning agents in **Godot Engine 4**.
+
+<br clear="right"/>
 
 ---
 
@@ -31,24 +53,24 @@ Software and systems engineer focused on low-level programming, custom embedded 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>SkillOrbit</h4>
+      <h4><a href="https://github.com/ToxicStyle-DevXplorer?tab=repositories">SkillOrbit</a></h4>
       <p>Peer-to-peer web platform enabling students to exchange technical skills with a fast, minimalist interface.</p>
       <code>HTML5</code> <code>Tailwind CSS v4</code> <code>JavaScript</code>
     </td>
     <td width="50%" valign="top">
-      <h4>Autonomous RL Simulation</h4>
+      <h4><a href="https://github.com/ToxicStyle-DevXplorer?tab=repositories">Autonomous RL Simulation</a></h4>
       <p>2D top-down simulation environment built in Godot 4 for training autonomous agents via <code>godot-rl-agents</code>.</p>
       <code>Python</code> <code>Godot 4</code> <code>Reinforcement Learning</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Wireless Corne Split Keyboard</h4>
+      <h4><a href="https://github.com/ToxicStyle-DevXplorer?tab=repositories">Wireless Corne Split Keyboard</a></h4>
       <p>Custom-built ergonomic split mechanical keyboard powered by SuperMini nRF52840 controllers and custom ZMK keymaps.</p>
       <code>ZMK Firmware</code> <code>nRF52840</code> <code>Hardware</code>
     </td>
     <td width="50%" valign="top">
-      <h4>ESP32 Interactive Companion</h4>
+      <h4><a href="https://github.com/ToxicStyle-DevXplorer?tab=repositories">ESP32 Interactive Companion</a></h4>
       <p>Compact embedded device built around the ESP32-S3 featuring an OLED display interface and capacitive touch controls.</p>
       <code>C++</code> <code>ESP32-S3</code> <code>Embedded</code>
     </td>
@@ -57,28 +79,20 @@ Software and systems engineer focused on low-level programming, custom embedded 
 
 ---
 
-### Technical Stack
+### Tech Stack
 
-**Languages**  
-![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=2DD4BF)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=2DD4BF)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=2DD4BF)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=sqlite&logoColor=2DD4BF)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=818CF8)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=818CF8)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,tailwind,sqlite,godot,arch,linux,neovim,git,obsidian&perline=7&theme=dark" alt="Core Tech Stack" />
+</div>
 
-**Frameworks, Engines & Embedded**  
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=2DD4BF)
-![Godot Engine](https://img.shields.io/badge/Godot_4-161B22?style=flat-square&logo=godotengine&logoColor=2DD4BF)
-![ESP32](https://img.shields.io/badge/ESP32_%2F_nRF52840-161B22?style=flat-square&logo=espressif&logoColor=818CF8)
-![ZMK](https://img.shields.io/badge/ZMK_Firmware-161B22?style=flat-square&logo=bluetooth&logoColor=2DD4BF)
+<br/>
 
-**Environment & Tools**  
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-161B22?style=flat-square&logo=archlinux&logoColor=2DD4BF)
-![Linux](https://img.shields.io/badge/Hyprland-161B22?style=flat-square&logo=linux&logoColor=818CF8)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=2DD4BF)
-![Neovim](https://img.shields.io/badge/Neovim-161B22?style=flat-square&logo=neovim&logoColor=2DD4BF)
-![Obsidian](https://img.shields.io/badge/Obsidian-161B22?style=flat-square&logo=obsidian&logoColor=818CF8)
+<div align="center">
+  <img src="https://img.shields.io/badge/ESP32--S3-161B22?style=flat-square&logo=espressif&logoColor=818CF8" alt="ESP32-S3" />
+  <img src="https://img.shields.io/badge/nRF52840-161B22?style=flat-square&logo=nordicsemi&logoColor=2DD4BF" alt="nRF52840" />
+  <img src="https://img.shields.io/badge/ZMK_Firmware-161B22?style=flat-square&logo=bluetooth&logoColor=2DD4BF" alt="ZMK Firmware" />
+  <img src="https://img.shields.io/badge/Hyprland-161B22?style=flat-square&logo=wayland&logoColor=818CF8" alt="Hyprland" />
+</div>
 
 ---
 
@@ -129,3 +143,9 @@ Keyboard  Wireless Corne Split (nRF52840 / ZMK)
 <!--END_SECTION:activity-->
 
 </details>
+
+<br/>
+
+<div align="center">
+  <sub><i>"Simplicity is prerequisite for reliability." — Edsger W. Dijkstra</i></sub>
+</div>
