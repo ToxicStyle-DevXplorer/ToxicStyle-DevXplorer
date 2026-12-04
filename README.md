@@ -3,7 +3,7 @@
 <!-- Рекомендуемое разрешение: 1280x320 px (или 1600x400 px)   -->
 <!-- ========================================================= -->
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="ToxicStyle-DevXplorer Banner" />
+  <img src="banner.jpg" width="100%" alt="ToxicStyle-DevXplorer Banner" />
 </div>
 
 <div align="center">
